@@ -1,12 +1,10 @@
-
 import random
 
+words = random.choice(["solar", "environment", "ocean", "superman", "batman", "forest", "mountain", "nation", "asia", "europe", 
+"science", "engish", "story", "terminal", "command", "virtual"])
 
-word=random.choice(["python", "java", "kotlin", "javascript","forest","nation","ocean","mountain","story"])
-
-
-name=input("Enter your name: ")
-print("Welcome", name)
-print("-------------------")
-print("before finishing 10 attempts guess the word")
-print(word)
+name = input("Enter Your Name")
+print("Welcome ", name)
+print("----------------------")
+print("Before finishing 10 attempts guess the word")
+print(words)
