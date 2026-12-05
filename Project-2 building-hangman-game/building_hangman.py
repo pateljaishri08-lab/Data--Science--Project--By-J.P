@@ -1,3 +1,12 @@
+
+
+
+
+
+word=["python", "java", "kotlin", "javascript","forest","nation","ocean"]
+
+
+
 name=input("Enter your name: ")
 print("Welcome", name)
 print("-------------------")
